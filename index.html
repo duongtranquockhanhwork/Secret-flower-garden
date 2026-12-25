@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#121b3f">
+<title>Một khu vườn nhỏ</title>
+<link rel="stylesheet" href="giao-dien.css">
+</head>
+<body data-canh="mo-dau">
+  <div class="troi" aria-hidden="true">
+    <i class="dem"></i><i class="hung"></i><i class="sang"></i>
+    <div id="sao"></div>
+    <b class="trang"></b><b class="mat-troi"></b>
+  </div>
+
+  <div id="vuon">
+    <svg class="doi" viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true">
+      <path class="doi-xa" d="M0 120C160 40 300 60 470 110S800 150 1000 50V300H0Z"/>
+      <path class="doi-gan" d="M0 190C220 130 380 200 560 180S860 130 1000 190V300H0Z"/>
+    </svg>
+    <div id="cay"></div>
+    <div id="co" aria-hidden="true"></div>
+  </div>
+
+  <main>
+    <section id="mo-dau" class="canh">
+      <h1></h1>
+      <button class="nut"></button>
+    </section>
+    <section id="hoa" class="canh" hidden>
+      <div id="loi" aria-live="polite"></div>
+      <button class="nut" hidden></button>
+    </section>
+    <section id="thu" class="canh" tabindex="-1" hidden>
+      <div id="noi-dung-thu"></div>
+    </section>
+    <section id="hoi" class="canh" tabindex="-1" hidden></section>
+  </main>
+
+  <button id="nut-nhac" hidden>Tắt nhạc</button>
+  <div id="canh-roi" aria-hidden="true"></div>
+  <audio id="nhac" loop preload="auto"></audio>
+  <audio id="ghi-am" preload="none"></audio>
+
+  <script src="noi-dung.js"></script>
+  <script src="vuon-hoa.js"></script>
+</body>
+</html>
